@@ -1,0 +1,33 @@
+h1, .footer{
+    /*ESTILO DE CONTRUCCION*/
+    background: blanchedalmond;
+    border: 5px solid rgb(red, green, blue);
+    width: 60%;
+    height: auto;
+
+       /*ESTILO DE ALINEACION*/
+    margin: 0px auto;
+    padding: 5px;
+    
+     /*ESTILO DE ALINEACION*/
+     color: rgb(11, 27, 27);
+     text-align: center;
+}
+
+.conted{
+/*ESTILO DE CONSTRUCCION*/
+background-color: aquamarine;
+border: 10PX solid #cdcdcd;
+width: 50%;
+height: auto;
+
+   /*ESTILO DE ALINEACION*/
+    margin: 0px auto;
+    padding: 5px;
+    
+     /*ESTILO DE ALINEACION*/
+     color: rgb(11, 27, 27);
+     text-align: center;
+
+}
+
